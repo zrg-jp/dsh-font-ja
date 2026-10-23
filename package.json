@@ -1,0 +1,19 @@
+{
+  "name": "dsh-font-ja",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DSH Web の UI/コードフォントで日本語字形（ヒラギノ等）を中国語フォントより優先させるローカル client プラグイン",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
